@@ -25,22 +25,6 @@ I learn by building: exploring an idea, developing it, testing it in real workfl
 
 > **I believe the best technology doesn't just look impressive — it solves real problems.**
 
-## 🚀 Featured Public Projects
-
-Only public repositories are linked here. Private and internal projects are intentionally excluded.
-
-### 🏥 [Omelnour Medical Center](https://github.com/drpeterramsis/omelnour-medicalcenter)
-Healthcare-focused digital presence and tools supporting a medical center.
-
-### 📱 [Xopoc](https://github.com/drpeterramsis/xopoc)
-A mobile application project exploring useful digital experiences.
-
-### 📊 [Data Analysis](https://github.com/drpeterramsis/data-analysis)
-Projects and experiments focused on working with data and extracting useful insights.
-
-### 🧰 [PACE Calculators](https://github.com/drpeterramsis/pace-calculators)
-A public collection of calculator tools and related experiments.
-
 ## 🧠 What I Like Building
 
 - 🩺 **HealthTech:** Clinical tools, nutrition platforms, patient workflows, and healthcare applications.
@@ -90,7 +74,6 @@ A public collection of calculator tools and related experiments.
 
 I'm always interested in exchanging ideas, exploring useful technologies, and collaborating on projects that make a difference.
 
-- 💻 Explore my repositories: [github.com/drpeterramsis](https://github.com/drpeterramsis)
 - 🌍 Based in Egypt 🇪🇬
 
 ---
