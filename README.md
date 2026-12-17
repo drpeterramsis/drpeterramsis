@@ -25,39 +25,21 @@ I learn by building: exploring an idea, developing it, testing it in real workfl
 
 > **I believe the best technology doesn't just look impressive — it solves real problems.**
 
-## 🚀 Featured Projects
+## 🚀 Featured Public Projects
 
-A selection of projects that reflect the areas I enjoy building in.
+Only public repositories are linked here. Private and internal projects are intentionally excluded.
 
-### 🥗 [DietNova](https://github.com/drpeterramsis/diet-nova)
-**Clinical Nutrition & Diet Planning Platform**
-
-A digital workspace for clinical nutrition workflows, including patient profiles, assessments, calorie calculations, food exchanges, and meal planning.
-
-### 📅 [PACE](https://github.com/drpeterramsis/pace)
-**Planning, Activity & Collaboration Environment**
-
-A planning and collaboration platform designed to organize activities, calendars, workflows, and team coordination.
-
-### 🏥 [SchediXa](https://github.com/drpeterramsis/schedixa)
-**Smart Healthcare Scheduling**
-
-A scheduling project focused on organizing healthcare teams, clinics, and operational activities.
-
-### 📊 [DataCraft](https://github.com/drpeterramsis/datacraft)
-**Data & Analytics Tools**
-
-Exploring practical ways to transform data into useful insights, reports, and decision-support tools.
+### 🏥 [Omelnour Medical Center](https://github.com/drpeterramsis/omelnour-medicalcenter)
+Healthcare-focused digital presence and tools supporting a medical center.
 
 ### 📱 [Xopoc](https://github.com/drpeterramsis/xopoc)
-**Mobile App Project**
+A mobile application project exploring useful digital experiences.
 
-A mobile application project exploring useful digital experiences and app development.
+### 📊 [Data Analysis](https://github.com/drpeterramsis/data-analysis)
+Projects and experiments focused on working with data and extracting useful insights.
 
-### 🌐 [Omelnour Medical Center](https://github.com/drpeterramsis/omelnour-medicalcenter)
-**Healthcare Digital Presence**
-
-Digital tools and web experiences supporting a medical center and its services.
+### 🧰 [PACE Calculators](https://github.com/drpeterramsis/pace-calculators)
+A public collection of calculator tools and related experiments.
 
 ## 🧠 What I Like Building
 
